@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>MSI B760M GAMING PLUS — Компоненты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MSI B760M GAMING PLUS [DDR5, Wi-Fi]</h1>
+    <p class="subtitle">Нажмите на компонент — узнайте что это и для чего!</p>
+  </header>
+  <main>
+    <div class="mainboard-img-wrap">
+      <img src="img/plata.png" alt="Главный радиатор MSI" class="mainboard-img">
+      <p class="img-description">Интерактивная схема: изучите, за что отвечает каждая часть вашей платы.</p>
+    </div>
+    <div class="cards-grid">
+      <!-- Слоты PCI-Express -->
+      <div class="card" 
+           data-title="Слоты PCI-Express"
+           data-img="img/comet_pcmqQFWTkE.png"
+           data-desc="Сюда подключают видеокарты, быстрые SSD и платы расширения. PCI-E x16 — самый быстрый формат для современных GPU и NVMe.">
+        <img src="img/comet_pcmqQFWTkE.png" alt="PCI-Express">
+        <span>Слоты PCI-Express</span>
+      </div>
+      <!-- Процессорный сокет -->
+      <div class="card" 
+           data-title="Процессорный сокет LGA1700"
+           data-img="img/soket.png"
+           data-desc="Сокет LGA1700 — именно сюда устанавливается процессор Intel. Без него компьютер не работает.">
+        <img src="img/soket.png" alt="Сокет LGA1700">
+        <span>Сокет LGA1700</span>
+      </div>
+      <!-- VRM радиатор -->
+      <div class="card" 
+           data-title="Верхний радиатор VRM"
+           data-img="img/comet_FJ2U6zLQRU.png"
+           data-desc="Радиатор системы питания — охлаждает силовые элементы, гарантирует стабильную работу процессора.">
+        <img src="img/comet_FJ2U6zLQRU.png" alt="Радиатор VRM">
+        <span>Верхний радиатор VRM</span>
+      </div>
+      <!-- Задняя панель разъемов -->
+      <div class="card" 
+           data-title="Порты и разъемы"
+           data-img="img/comet_mrgYvuTXIW.png"
+           data-desc="Порты для подключения мониторов, клавиатуры, мыши, сети, Wi-Fi антенн, наушников и USB. Основа для работы всей периферии.">
+        <img src="img/comet_mrgYvuTXIW.png" alt="Разъемы и порты">
+        <span>Порты и разъемы</span>
+      </div>
+      <!-- Основной радиатор с драконом MSI -->
+      <div class="card" 
+           data-title="Главный радиатор MSI"
+           data-img="img/ras.png"
+           data-desc="Стильный серебристый радиатор MSI — охлаждает чипсет и украшает ваш ПК.">
+        <img src="img/ras.png" alt="Главный радиатор MSI">
+        <span>Главный радиатор MSI</span>
+      </div>
+      <!-- 24-pin ATX питание -->
+      <div class="card" 
+           data-title="24-pin ATX"
+           data-img="img/atx.png"
+           data-desc="Основной разъем для подачи питания на всю материнскую плату от блока питания. Без него система не включится.">
+        <img src="img/atx.png" alt="24-pin ATX">
+        <span>24-pin ATX</span>
+      </div>
+      <!-- Слоты DDR5 -->
+      <div class="card" 
+           data-title="Слоты DDR5"
+           data-img="img/ddr5.png"
+           data-desc="Слоты для оперативной памяти DDR5 — отвечают за быструю работу системы и приложений. Устанавливайте модули для производительности.">
+        <img src="img/ddr5.png" alt="Слоты DDR5">
+        <span>Слоты DDR5</span>
+      </div>
+      <!-- M.2 слот с радиатором Shield Frozr -->
+      <div class="card" 
+           data-title="Слот M.2 и Shield Frozr"
+           data-img="img/m2.png"
+           data-desc="Слот для подключения NVMe SSD. Радиатор Shield Frozr — защищает накопитель от перегрева при высоких нагрузках.">
+        <img src="img/m2.png" alt="M.2 и Shield Frozr">
+        <span>M.2 и Shield Frozr</span>
+      </div>
+    </div>
+  </main>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <img id="modal-img" src="" alt="Фото компонента">
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+  <footer>
+    <p>© 2025 MSI B760M GAMING PLUS | Интерактивное описание компонентов</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

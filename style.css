@@ -1,0 +1,179 @@
+body {
+  background: #0e0f0f;
+  color: #c9d1d9;
+  font-family: "Inter", Arial, sans-serif;
+  margin: 0;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 40px 0 20px;
+  background: #0c0d0d;
+  border-bottom: 1px solid #1b1f1f;
+}
+
+h1 {
+  color: #7aff6b;
+  font-size: 2.6em;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.subtitle {
+  color: #8bff71;
+  font-size: 1.2em;
+  margin-top: 6px;
+}
+
+/* MAIN BOARD IMG */
+.mainboard-img-wrap {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.mainboard-img {
+  width: 480px;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(50,255,100,0.15);
+  border: 1px solid #1c3320;
+}
+
+.img-description {
+  color: #7aff89;
+  margin-top: 10px;
+  font-size: 1.05em;
+}
+
+/* GRID */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: 50px auto 60px;
+  padding: 0 20px;
+}
+
+/* CARD */
+.card {
+  background: #101212;
+  border: 1px solid #1c1f1f;
+  border-radius: 14px;
+  padding: 24px 16px 30px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.25s ease;
+  position: relative;
+  box-shadow: 0 0 0px transparent;
+}
+
+/* Inner Glow */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  padding: 2px;
+  background: linear-gradient(135deg, #1f3b1f 0%, #121515 40%, #0c0d0d 100%);
+  -webkit-mask: 
+     linear-gradient(#fff 0 0) content-box, 
+     linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Card Hover */
+.card:hover {
+  transform: translateY(-6px) scale(1.03);
+  border-color: #00ff6a;
+  box-shadow: 0 0 22px rgba(0,255,100,0.25);
+}
+
+/* Card Image */
+.card img {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #2b2f2f;
+  transition: 0.25s ease;
+}
+
+/* Image Hover Zoom */
+.card:hover img {
+  transform: scale(1.05);
+  border-color: #00ff6a;
+}
+
+/* Card Title */
+.card span {
+  display: block;
+  margin-top: 14px;
+  color: #c9ffd1;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 12, 8, 0.8);
+  backdrop-filter: blur(4px);
+  z-index: 999;
+}
+
+.modal-content {
+  background: #0e1111;
+  border: 1px solid #1c3320;
+  border-radius: 16px;
+  width: 520px;
+  margin: 5% auto;
+  padding: 28px;
+  text-align: center;
+  box-shadow: 0 0 40px rgba(0,255,100,0.2);
+}
+
+#modal-img {
+  width: 350px;
+  border-radius: 10px;
+  border: 1px solid #2b3f2b;
+}
+
+#modal-title {
+  color: #7aff6b;
+  margin-top: 14px;
+  font-size: 1.3em;
+}
+
+#modal-desc {
+  color: #d0ffd8;
+  font-size: 1.05em;
+  margin-top: 6px;
+}
+
+.close-btn {
+  position: absolute;
+  right: 26px;
+  top: 18px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #8cff90;
+  transition: 0.2s;
+}
+
+.close-btn:hover {
+  color: #00ff6a;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  color: #71ff8b;
+  background: #0c0e0c;
+  border-top: 1px solid #1c3320;
+}
